@@ -1,2 +1,2 @@
 rpi-buildroot wikiへようこそ。
-ここではrpi-buildrootといBuildrootの基本的な使用法および典型的な使用例をナレッジベース的に蓄積していきます。
+ここではrpi-buildrootとBuildrootの基本的な使用法および典型的な使用例をナレッジベース的に蓄積していきます。
