@@ -2,6 +2,6 @@
 
 Welcome to rpi-buildroot wiki!
 
-For basic usage, see [here](./usage.md).
+For basic usage, see [here](./Usage).
 For application examples, internal details, and some more information,
 see list of contents shown right sidebar.

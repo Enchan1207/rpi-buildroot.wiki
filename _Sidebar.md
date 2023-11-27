@@ -1,10 +1,10 @@
-## [Home](./Home.md)
+## [Home](./Home)
 
 ## List of contents
 
- - [Basic usage](./Usage.md)
+ - [Basic usage](./Usage)
  - Application examples
-    - [OpenSSH server](./examples/OpenSSH.md)
+    - [OpenSSH server](./examples/OpenSSH)
     - Effective caching
  - Details
     - About Buildroot

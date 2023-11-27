@@ -1,3 +1,5 @@
-This page shows basic usage of rpi-buildroot.
+This page shows usage of rpi-buildroot.
 
+## Basic usage
 
+## Details
