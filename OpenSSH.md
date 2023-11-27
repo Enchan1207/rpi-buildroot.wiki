@@ -9,7 +9,8 @@ Buildroot provides OpenSSH package (server/client), so you can easily configure 
 
 Enable `openssh` (and `client`, `server` if needed) at *Target packages* > *Networking applications*.
 
-![package configuration](./resources/openssh_package.png)
+<img width="720" alt="openssh_package" src="https://github.com/Enchan1207/rpi-buildroot/assets/51850597/3a7ffae7-4778-4a9b-964d-961a3fbac9ee">
+
 
 ### 2. SSH configuration
 
