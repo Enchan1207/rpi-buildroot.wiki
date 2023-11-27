@@ -8,6 +8,7 @@
     - [OpenSSH server](./OpenSSH)
     - Effective caching
     - Add general users
+    - Use HTTPS
  - Details
     - About Buildroot
     - How rpi-buildroot uses actions cache
