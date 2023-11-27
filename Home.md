@@ -2,6 +2,7 @@
 
 Welcome to rpi-buildroot wiki!
 
-For basic usage, see [here](./Usage).
-For application examples, internal details, and some more information,
-see list of contents shown right sidebar.
+For basic usage, see [here](./Usage).  
+For application examples, internal details, and some more information, see list of contents shown sidebar.
+
+List items that are not linked to any page are like idea memo. These will be added in the future.

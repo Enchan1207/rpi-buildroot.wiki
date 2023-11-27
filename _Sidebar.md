@@ -4,8 +4,10 @@
 
  - [Basic usage](./Usage)
  - Application examples
+    - [RootFS Overlay](./RootFS_overlay)
     - [OpenSSH server](./OpenSSH)
     - Effective caching
+    - Add general users
  - Details
     - About Buildroot
     - How rpi-buildroot uses actions cache
